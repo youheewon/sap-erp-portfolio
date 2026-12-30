@@ -22,8 +22,8 @@
   <title>About Me | SAP ERP Portfolio</title>
   <link rel="stylesheet" href="style.css?v=emphasis-20261012" />
   <link rel="stylesheet" href="project-gallery.css?v=gallery-text-20261012" />
-  <link rel="stylesheet" href="theme.css" />
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="theme.css?v=languages-1" />
+  <script src="app.js?v=languages-1" defer></script>
 </head>
 <body>
   <div class="mobile-topbar">
@@ -78,6 +78,10 @@
         <div class="crumb"><span class="crumb-muted">PORTFOLIO</span><span class="crumb-divider">/</span><span id="current-crumb">About Me</span></div>
         <div class="header-actions">
           <a class="header-github" href="https://github.com/youheewon" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <div class="language-switch" role="group" aria-label="언어 선택">
+            <button type="button" lang="ko" data-language="ko" aria-label="한국어" aria-pressed="true">KO</button>
+            <button type="button" lang="en" data-language="en" aria-label="English" aria-pressed="false">EN</button>
+          </div>
           <button id="theme-toggle" class="theme-switch" type="button" role="switch" aria-checked="true" aria-label="라이트 모드 켜기" title="라이트 모드 켜기">
             <span class="theme-switch-option theme-switch-sun" aria-hidden="true">☀️</span>
             <span class="theme-switch-option theme-switch-moon" aria-hidden="true">🌙</span>

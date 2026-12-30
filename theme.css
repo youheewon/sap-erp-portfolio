@@ -1,5 +1,41 @@
 /* Manual light/dark toggle. Theme changes never alter the original project screenshots. */
 .header-actions{display:flex;align-items:center;gap:14px}
+.language-switch {
+  display:flex;
+  padding:3px;
+  border:1px solid var(--line);
+  background:var(--sidebar);
+  border-radius:24px;
+}
+.language-switch button {
+  border:0;
+  background:transparent;
+  color:var(--muted);
+  border-radius:20px;
+  font-size:12px;
+  font-weight:750;
+  width:43px;
+  height:35px;
+  cursor:pointer;
+}
+.language-switch button[aria-pressed="true"] {background:var(--accent);color:var(--surface)}
+.language-switch button:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
+.workspace-header {gap:8px}
+.crumb {min-width:0}
+#current-crumb {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:lang(en) .content {overflow-wrap:anywhere;word-break:normal}
+html:lang(en) .page-title {text-wrap:balance}
+@media(max-width:900px) {
+  .crumb-muted,.crumb-divider {display:none}
+}
+@media(max-width:700px) {
+  .language-switch button {width:38px;height:31px}
+}
+@media(max-width:510px) {
+  .workspace-header .header-github {display:none}
+  .workspace-header .header-actions {gap:6px}
+  .workspace-header {padding:0 12px}
+}
 .theme-switch{appearance:none;display:flex;align-items:center;justify-content:center;gap:3px;width:104px;height:43px;padding:4px;background:#edf2f8;border:1px solid #e2e8f0;border-radius:999px;cursor:pointer;flex:none;transition:background .18s,border-color .18s}
 .theme-switch-option{width:44px;height:33px;display:flex;align-items:center;justify-content:center;border-radius:999px;font-size:19px;line-height:1;opacity:.58;filter:grayscale(.35);transition:background .18s,color .18s,opacity .18s}
 :root:not([data-theme="dark"]) .theme-switch-sun{background:#dbe6f3;opacity:1;filter:none}

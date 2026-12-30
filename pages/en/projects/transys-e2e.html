@@ -1,0 +1,450 @@
+<section class="project-app-detail e2e-page transys-page">
+  <p class="eyebrow">PROJECT 02 · Team of 6 · Project manager</p>
+  <h1 class="page-title">Hyundai Transys E2E</h1>
+  <p class="page-lead">In this <strong>university SAP project</strong>, we studied automotive parts manufacturing using public information about Hyundai Transys. We built the scenario around <strong>custom ABAP programs (CBOs)</strong>. This was not a deployment for Hyundai Transys.</p>
+  <div class="detail-meta"><span>ABAP Report / Screen</span><span>SD·FI CBO</span><span>SD, MM, PP and FI integration</span><span>Input Check</span><span>PM / Scheduling</span></div>
+  <div class="detail-grid">
+    <article class="detail-panel surface"><h3>My Role / Implementation</h3>
+<ul>
+      <li>Led <strong>end-to-end process design</strong> and managed the schedule and development standards.</li>
+      <li>Defined cross-module inputs and outputs and wrote program specifications.</li>
+      <li>Developed <strong>custom SD and FI programs</strong> and implemented sales order validation.</li>
+      <li>Helped complete delayed features and tested integration across modules.</li>
+    </ul></article>
+    <article class="detail-panel surface"><h3>Project Approach</h3>
+<p>We researched plants, products, supply chains and customers to model SAP organizational units and workflows. I defined the data each program needed to exchange with the next module. The MM and PP screens show the team’s work, separate from my own development.</p>
+</article>
+  </div>
+  <nav class="e2e-section-nav" aria-label="Project chapters">
+    <span class="e2e-nav-label">CHAPTER</span>
+    <button type="button" class="chapter-link is-current" data-scroll-to="transys-planning">01 · Design / Schedule</button>
+<button type="button" class="chapter-link" data-scroll-to="transys-sd">02 · SD</button>
+<button type="button" class="chapter-link" data-scroll-to="transys-mm">03 · MM</button>
+<button type="button" class="chapter-link" data-scroll-to="transys-pp">04 · PP</button>
+<button type="button" class="chapter-link" data-scroll-to="transys-fi">05 · FI</button>
+<button type="button" class="chapter-link" data-scroll-to="transys-pm">06 · PM / Issues</button>
+<button type="button" class="chapter-link" data-scroll-to="transys-technical">07 · Technical Note</button>
+  </nav>
+  <section class="e2e-chapter" id="transys-planning" aria-labelledby="transys-title-0">
+  <p class="eyebrow">CHAPTER 01</p>
+  <h2 class="chapter-title" id="transys-title-0">01. Project design and scheduling</h2>
+  <p class="chapter-intro">I used public information about Hyundai Transys to model automotive parts manufacturing. As PM, I set a <strong>15-week schedule</strong>, defined naming conventions and designed the shared organizational structure and processes.</p>
+  <div class="capture-list"><article class="capture-step" aria-labelledby="transys-figure-1">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/08_naming_rule.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: ABAP naming conventions and package structure">
+       <img class="capture-image" src="assets/projects/transys-e2e/08_naming_rule.jpg" alt="ABAP naming conventions and package structure" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>08_naming_rule.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 01 / 04 · Design / Schedule</span>
+     <h4 id="transys-figure-1">ABAP naming conventions and package structure</h4>
+     <p>I documented consistent names for each module’s packages, database tables, domains, programs and message classes.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-2">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/01_project_schedule.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: 15-week project schedule">
+       <img class="capture-image" src="assets/projects/transys-e2e/01_project_schedule.jpg" alt="15-week project schedule" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>01_project_schedule.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 02 / 04 · Design / Schedule</span>
+     <h4 id="transys-figure-2">15-week project schedule</h4>
+     <p>I planned the work from initial analysis through table and screen design, module development, interface testing and presentation preparation.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-3">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/02_sap_org_structure.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: SAP organizational structure">
+       <img class="capture-image" src="assets/projects/transys-e2e/02_sap_org_structure.jpg" alt="SAP organizational structure" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>02_sap_org_structure.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 03 / 04 · Organizational design</span>
+     <h4 id="transys-figure-3">SAP organizational structure</h4>
+     <p>I modeled relationships between company codes, plants, storage locations and sales organizations for the parts and seating business lines.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-4">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/03_e2e_process.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: End-to-end flow across SD, MM, PP and FI">
+       <img class="capture-image" src="assets/projects/transys-e2e/03_e2e_process.jpg" alt="End-to-end flow across SD, MM, PP and FI" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>03_e2e_process.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 04 / 04 · Process design</span>
+     <h4 id="transys-figure-4">End-to-end flow across SD, MM, PP and FI</h4>
+     <p>I designed the team’s process from inquiry and sales order through procurement, production, goods issue, billing and accounting.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+</div>
+</section>
+<section class="e2e-chapter" id="transys-sd" aria-labelledby="transys-title-1">
+  <p class="eyebrow">CHAPTER 02</p>
+  <h2 class="chapter-title" id="transys-title-1">02. SD — Sales & Distribution</h2>
+  <p class="chapter-intro">I built custom programs for inquiries, quotations, sales orders and outbound deliveries. In the sales order program, I added <strong>header and item validation</strong> and status changes to prevent invalid data from reaching downstream steps.</p>
+  <div class="capture-list"><article class="capture-step" aria-labelledby="transys-figure-5">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/09_sd_inquiry.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Inquiry lookup and sales area validation">
+       <img class="capture-image" src="assets/projects/transys-e2e/09_sd_inquiry.jpg" alt="Inquiry lookup and sales area validation" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>09_sd_inquiry.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 01 / 08 · SD</span>
+     <h4 id="transys-figure-5">Inquiry lookup and sales area validation</h4>
+     <p>Users filter inquiries by sales organization, distribution channel and division. Invalid sales areas trigger an error message.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-6">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/10_sd_quotation.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Quotation lookup and document management">
+       <img class="capture-image" src="assets/projects/transys-e2e/10_sd_quotation.jpg" alt="Quotation lookup and document management" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>10_sd_quotation.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 02 / 08 · SD</span>
+     <h4 id="transys-figure-6">Quotation lookup and document management</h4>
+     <p>The screen retrieves quotations for a sales area and displays the results in a table control.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-7">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/11_sd_credit_limit.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Sales order approval and credit checks">
+       <img class="capture-image" src="assets/projects/transys-e2e/11_sd_credit_limit.jpg" alt="Sales order approval and credit checks" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>11_sd_credit_limit.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 03 / 08 · SD</span>
+     <h4 id="transys-figure-7">Sales order approval and credit checks</h4>
+     <p>When a user approves an order, the program checks the customer’s credit limit and delivery conditions, then updates the order status.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-8">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/04_sales_order_cbo.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Creating a sales order — Header and items">
+       <img class="capture-image" src="assets/projects/transys-e2e/04_sales_order_cbo.jpg" alt="Creating a sales order — Header and items" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>04_sales_order_cbo.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 04 / 08 · SD</span>
+     <h4 id="transys-figure-8">Creating a sales order — Header and items</h4>
+     <p>Screen 200 collects header and item data and stores them in separate tables. Inputs include the sold-to party, requested delivery date, material and order quantity.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-9">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/05_so_input_check.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Customer validation">
+       <img class="capture-image" src="assets/projects/transys-e2e/05_so_input_check.jpg" alt="Customer validation" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>05_so_input_check.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 05 / 08 · SD</span>
+     <h4 id="transys-figure-9">Customer validation</h4>
+     <p>The program checks that the sold-to and ship-to parties belong to the current sales area and flags invalid customers.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-10">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/12_sd_rdd_validation.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Requested delivery date validation">
+       <img class="capture-image" src="assets/projects/transys-e2e/12_sd_rdd_validation.jpg" alt="Requested delivery date validation" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>12_sd_rdd_validation.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 06 / 08 · SD</span>
+     <h4 id="transys-figure-10">Requested delivery date validation</h4>
+     <p>The program flags invalid dates before saving so that an incorrect request date cannot pass to the next step.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-11">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/13_sd_validation_details.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Document currency validation">
+       <img class="capture-image" src="assets/projects/transys-e2e/13_sd_validation_details.jpg" alt="Document currency validation" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>13_sd_validation_details.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 07 / 08 · SD</span>
+     <h4 id="transys-figure-11">Document currency validation</h4>
+     <p>The project only allowed KRW. The program displays an error if the user enters any other currency.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-12">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/14_sd_delivery_status.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Outbound delivery approval and billing">
+       <img class="capture-image" src="assets/projects/transys-e2e/14_sd_delivery_status.jpg" alt="Outbound delivery approval and billing" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>14_sd_delivery_status.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 08 / 08 · SD</span>
+     <h4 id="transys-figure-12">Outbound delivery approval and billing</h4>
+     <p>The program checks goods issue status and allows billing only for completed deliveries.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+</div>
+</section>
+<section class="e2e-chapter" id="transys-mm" aria-labelledby="transys-title-2">
+  <p class="eyebrow">CHAPTER 03</p>
+  <h2 class="chapter-title" id="transys-title-2">03. MM — Materials Management</h2>
+  <p class="chapter-intro">A teammate developed the MM programs. As PM, I checked the documents and data passed between requisition approval, purchasing, inspection and invoice verification.</p>
+  <div class="capture-list"><article class="capture-step" aria-labelledby="transys-figure-13">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/15_mm_pr_approval.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Approving or rejecting purchase requisitions">
+       <img class="capture-image" src="assets/projects/transys-e2e/15_mm_pr_approval.jpg" alt="Approving or rejecting purchase requisitions" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>15_mm_pr_approval.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 01 / 04 · MM</span>
+     <h4 id="transys-figure-13">Approving or rejecting purchase requisitions</h4>
+     <p>Only approved requisitions move from the pending list to purchase order creation.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-14">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/16_mm_po_creation.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Creating a purchase order">
+       <img class="capture-image" src="assets/projects/transys-e2e/16_mm_po_creation.jpg" alt="Creating a purchase order" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>16_mm_po_creation.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 02 / 04 · MM</span>
+     <h4 id="transys-figure-14">Creating a purchase order</h4>
+     <p>The user selects an approved requisition and checks the supplier details before creating the purchase order.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-15">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/17_mm_quality_inspection.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Recording quality inspection results">
+       <img class="capture-image" src="assets/projects/transys-e2e/17_mm_quality_inspection.jpg" alt="Recording quality inspection results" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>17_mm_quality_inspection.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 03 / 04 · MM</span>
+     <h4 id="transys-figure-15">Recording quality inspection results</h4>
+     <p>The ALV grid lists purchase order items and lets users record the inspection date, defective quantity and reason.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-16">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/18_mm_invoice_verification.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Invoice Verification">
+       <img class="capture-image" src="assets/projects/transys-e2e/18_mm_invoice_verification.jpg" alt="Invoice Verification" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>18_mm_invoice_verification.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 04 / 04 · MM</span>
+     <h4 id="transys-figure-16">Invoice Verification</h4>
+     <p>Users select a reference document after goods receipt and enter the invoice amount and posting date. The program checks required fields and mismatched totals.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+</div>
+</section>
+<section class="e2e-chapter" id="transys-pp" aria-labelledby="transys-title-3">
+  <p class="eyebrow">CHAPTER 04</p>
+  <h2 class="chapter-title" id="transys-title-3">04. PP — Production Planning</h2>
+  <p class="chapter-intro">A teammate implemented PP. These screens show how sales demand feeds into production planning and execution in our team’s scenario.</p>
+  <div class="capture-list"><article class="capture-step" aria-labelledby="transys-figure-17">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/19_pp_mrp.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Running MRP">
+       <img class="capture-image" src="assets/projects/transys-e2e/19_pp_mrp.jpg" alt="Running MRP" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>19_pp_mrp.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 01 / 03 · PP</span>
+     <h4 id="transys-figure-17">Running MRP</h4>
+     <p>The MRP program checks demand by plant and calculates material requirements and production plans.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-18">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/20_pp_production_order.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Production order screen">
+       <img class="capture-image" src="assets/projects/transys-e2e/20_pp_production_order.jpg" alt="Production order screen" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>20_pp_production_order.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 02 / 03 · PP</span>
+     <h4 id="transys-figure-18">Production order screen</h4>
+     <p>The team’s production order program connects sales demand and material procurement to production.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-19">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/21_pp_confirmation.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Production confirmation and quality inspection">
+       <img class="capture-image" src="assets/projects/transys-e2e/21_pp_confirmation.jpg" alt="Production confirmation and quality inspection" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>21_pp_confirmation.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 03 / 03 · PP</span>
+     <h4 id="transys-figure-19">Production confirmation and quality inspection</h4>
+     <p>The team’s programs record production results and inspection data for the next step in the process.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+</div>
+</section>
+<section class="e2e-chapter" id="transys-fi" aria-labelledby="transys-title-4">
+  <p class="eyebrow">CHAPTER 05</p>
+  <h2 class="chapter-title" id="transys-title-4">05. FI — Financial Accounting</h2>
+  <p class="chapter-intro">I built custom programs for <strong>receivables and payables clearing and financial reporting</strong>. I validated input on the accounting screens and displayed the balance sheet and income statement in ALV.</p>
+  <div class="capture-list"><article class="capture-step" aria-labelledby="transys-figure-20">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/06_fi_open_item_cbo.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Looking up FI open items">
+       <img class="capture-image" src="assets/projects/transys-e2e/06_fi_open_item_cbo.jpg" alt="Looking up FI open items" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>06_fi_open_item_cbo.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 01 / 04 · FI</span>
+     <h4 id="transys-figure-20">Looking up FI open items</h4>
+     <p>Users select open items for posting and clearing. The program validates the company code and fiscal year.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-21">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/22_fi_posting.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Clearing open items and validating amounts">
+       <img class="capture-image" src="assets/projects/transys-e2e/22_fi_posting.jpg" alt="Clearing open items and validating amounts" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>22_fi_posting.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 02 / 04 · FI</span>
+     <h4 id="transys-figure-21">Clearing open items and validating amounts</h4>
+     <p>The screen displays the document header and items and checks that the amount entered matches the debit amount before processing.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-22">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/23_fi_balance_sheet.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Balance sheet">
+       <img class="capture-image" src="assets/projects/transys-e2e/23_fi_balance_sheet.jpg" alt="Balance sheet" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>23_fi_balance_sheet.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 03 / 04 · FI</span>
+     <h4 id="transys-figure-22">Balance sheet</h4>
+     <p>I used a split container to show assets alongside liabilities and equity in ALV, with multilingual account names and titles.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-23">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/24_fi_profit_loss.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Profit and loss statement">
+       <img class="capture-image" src="assets/projects/transys-e2e/24_fi_profit_loss.jpg" alt="Profit and loss statement" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>24_fi_profit_loss.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 04 / 04 · FI</span>
+     <h4 id="transys-figure-23">Profit and loss statement</h4>
+     <p>Users select a company code, fiscal year and period to view an income statement based on accounting data.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+</div>
+</section>
+<section class="e2e-chapter" id="transys-pm" aria-labelledby="transys-title-5">
+  <p class="eyebrow">CHAPTER 06</p>
+  <h2 class="chapter-title" id="transys-title-5">06. Project management — Standards and delays</h2>
+  <p class="chapter-intro">Beyond setting the initial schedule, I maintained shared development standards and managed design and implementation delays. The images below come from the issue list in our presentation.</p>
+  <div class="capture-list"><article class="capture-step" aria-labelledby="transys-figure-24">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/25_naming_rule_issue.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Clarifying naming conventions">
+       <img class="capture-image" src="assets/projects/transys-e2e/25_naming_rule_issue.jpg" alt="Clarifying naming conventions" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>25_naming_rule_issue.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 01 / 02 · PM / Issues</span>
+     <h4 id="transys-figure-24">Clarifying naming conventions</h4>
+     <p>The initial guidelines confused the team. I removed unnecessary rules, clarified the explanations and shared the revised version.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-25">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/07_schedule_issue.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Revising the design and development schedule">
+       <img class="capture-image" src="assets/projects/transys-e2e/07_schedule_issue.jpg" alt="Revising the design and development schedule" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>07_schedule_issue.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 02 / 02 · PM / Issues</span>
+     <h4 id="transys-figure-25">Revising the design and development schedule</h4>
+     <p>Table design and module development took longer than expected. The team agreed to extend those phases, and I revised the schedule accordingly.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+</div>
+</section>
+<section class="e2e-chapter" id="transys-technical" aria-labelledby="transys-title-6">
+  <p class="eyebrow">CHAPTER 07</p>
+  <h2 class="chapter-title" id="transys-title-6">07. Technical note — ABAP screens</h2>
+  <p class="chapter-intro">These examples show how I used HTML Viewer and checked for unsaved changes when a user left an edit screen.</p>
+  <div class="capture-list"><article class="capture-step" aria-labelledby="transys-figure-26">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/26_html_viewer_technical.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Loading a GitHub page in HTML Viewer">
+       <img class="capture-image" src="assets/projects/transys-e2e/26_html_viewer_technical.jpg" alt="Loading a GitHub page in HTML Viewer" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>26_html_viewer_technical.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 01 / 02 · Technical Note</span>
+     <h4 id="transys-figure-26">Loading a GitHub page in HTML Viewer</h4>
+     <p>I hosted our presentation cover page on GitHub and loaded it in the ABAP HTML Viewer. This was a UI exercise, not a business transaction.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+<article class="capture-step" aria-labelledby="transys-figure-27">
+   <div class="capture-visual">
+     <a class="capture-image-link" href="assets/projects/transys-e2e/27_screen_exit_technical.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Detecting changes and prompting the user to save">
+       <img class="capture-image" src="assets/projects/transys-e2e/27_screen_exit_technical.jpg" alt="Detecting changes and prompting the user to save" loading="lazy" decoding="async" />
+       <span class="capture-fallback" hidden>Image unavailable.<br><small>27_screen_exit_technical.jpg</small></span>
+     </a>
+   </div>
+   <div class="capture-copy">
+     <span class="capture-step-label">SCREEN 02 / 02 · Technical Note</span>
+     <h4 id="transys-figure-27">Detecting changes and prompting the user to save</h4>
+     <p>During PBO, I stored the original header and item data in an internal table. On exit, the program compares the current values with the originals and prompts the user to save changes.</p>
+     <span class="capture-zoom-hint">Open full-size image</span>
+   </div>
+ </article>
+</div>
+</section>
+  <p class="e2e-note">These examples come from our six-person university project presentation. I developed the SD and FI features; the MM and PP screens show the team’s work.</p>
+  <a class="action-link" href="#/projects">← All Projects</a>
+</section>
