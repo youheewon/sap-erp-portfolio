@@ -1,49 +1,41 @@
-# SAP ERP Portfolio — Navigator Shell
+# Heewon You | SAP ERP Developer Portfolio
 
-새 포트폴리오 구조의 초안입니다. 기존 GitHub Pages의 `main` 사이트는 Pull Request가 병합되기 전까지 변경하지 않습니다.
+https://youheewon.github.io/sap-erp-portfolio/
 
-## 화면 구조
+SAP E2E 프로세스 설계와 ABAP, RAP 개발 프로젝트를 정리한 포트폴리오입니다. 한국어와 영어로 볼 수 있습니다.
 
-- 왼쪽: SAP Object Navigator를 참고한 메뉴 트리
-- 오른쪽: 선택한 메뉴의 상세 콘텐츠
-- 첫 진입: **About Me**
-- 프로젝트: 프로젝트별 고유 해시 URL (`#/projects/rap-sd-o2c` 등)
-- 모바일: 왼쪽 메뉴 접기 / 열기
-- GitHub Pages: 정적 HTML + CSS + JavaScript (빌드 도구 불필요)
+Portfolio of SAP end-to-end process design, ABAP and RAP projects, available in Korean and English.
 
-## 파일
+## 프로젝트
+
+| 프로젝트 | 구분 |
+| --- | --- |
+| [농심 E2E](https://youheewon.github.io/sap-erp-portfolio/#/projects/nongshim-e2e) | 학내 6인 팀 프로젝트, PM |
+| [현대트랜시스 E2E](https://youheewon.github.io/sap-erp-portfolio/#/projects/transys-e2e) | 학내 6인 팀 프로젝트, PM |
+| [RAP SD O2C](https://youheewon.github.io/sap-erp-portfolio/#/projects/rap-sd-o2c) | 개인 프로젝트 |
+| [ABAP 렌터카](https://youheewon.github.io/sap-erp-portfolio/#/projects/abap-rental) | 개인 프로젝트 |
+| [KT SafeLine](https://youheewon.github.io/sap-erp-portfolio/#/projects/kt-safeline) | 6인 팀 프로젝트, Flutter 프론트엔드 |
+
+농심과 현대트랜시스 프로젝트는 공개 자료를 바탕으로 한 학내 프로젝트이며, 실제 기업에 구축한 시스템이 아닙니다.
+
+## 구조
+
+빌드 도구 없이 HTML, CSS, JavaScript로 만들었고 GitHub Pages로 배포합니다.
 
 ```text
-index.html
-style.css
-app.js
-pages/
-  about.html
-  certifications.html
-  projects.html
-  projects/
-    nongshim-e2e.html
-    transys-e2e.html
-    rap-sd-o2c.html
-    abap-rental.html
-    kt-safeline.html
-assets/
-  projects/                 # 스크린샷 / 흐름도 / 발표 자료 정리 예정
+index.html             공통 틀, 링크 미리보기 정보
+app.js                 페이지 이동, 언어 및 테마 전환
+style.css              공통 스타일
+project-gallery.css    프로젝트 상세 페이지 스타일
+pages/                 한국어 페이지
+pages/en/              영어 페이지
+assets/projects/       프로젝트 화면
+assets/thumbs/         프로젝트 목록 사진
+assets/link-preview.png  링크 공유용 이미지
 ```
 
-프로젝트마다 Repository를 새로 만들 필요는 없습니다. 현재 사이트에서 고유 URL을 제공하며, 실제 소스코드를 공개할 경우에만 별도 Repository로 분리해 연결하는 방향입니다.
-
-## 콘텐츠 추가 방법
-
-- 소개 수정: `pages/about.html`
-- 자격증 링크 수정: `pages/certifications.html`
-- 프로젝트 목록 수정: `pages/projects.html`
-- 프로젝트 상세 수정: `pages/projects/<slug>.html`
-- 사진 / 도식 추가: `assets/projects/<slug>/`에 파일을 올리고 상세 페이지의 placeholder를 실제 이미지로 교체
-- 페이지 경로 수정: `app.js`의 `routes`
-
-주의: 학교 SAP 서버의 접속정보, 인증자료, 계정, 회사 내부 자료, 권한 없는 SAP 소스코드를 공개 저장소에 올리지 마세요.
+내용을 고칠 때는 `pages/`와 `pages/en/`의 같은 파일을 함께 수정합니다.
 
 ## 로컬 확인
 
-정적 HTTP 서버에서 열어야 합니다. 예: `python -m http.server 8000` 실행 후 `http://localhost:8000/` 접속.
+`python -m http.server 8000`을 실행한 뒤 http://localhost:8000/ 에 접속합니다.
