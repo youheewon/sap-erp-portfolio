@@ -1,14 +1,15 @@
 <section class="project-app-detail e2e-page nongshim-page">
 <p class="eyebrow">PROJECT 01 · Team of 6 · Project manager</p>
-<h1 class="page-title">Nongshim E2E</h1>
-<p class="page-lead">For this <strong>university SAP project</strong>, we modeled food manufacturing using public information about Nongshim. We did not deploy a system for the company. We used <strong>standard SAP transactions and configuration</strong> wherever possible and built <strong>custom ABAP programs (CBOs)</strong> for specific gaps.</p>
-<div class="detail-meta"><span>SAP Standard</span><span>SD / MM / FI / CO Configuration</span><span>PP integration</span><span>Batch · SLED</span><span>ABAP CBO</span><span>PM · End-to-end testing</span></div>
+<h1 class="page-title">Nongshim: End-to-End SAP Process</h1>
+<p class="page-lead">For this <strong>university SAP project</strong>, we modeled food manufacturing using public information about Nongshim. We did not deploy a system for the company. We used <strong>standard SAP transactions and configuration</strong> wherever possible and built <strong>custom ABAP programs</strong> for specific gaps.</p>
+  <p class="slide-note">Slides are in Korean; captions summarize each screen.</p>
+<div class="detail-meta"><span>SAP Standard</span><span>SD / MM / FI / CO Configuration</span><span>PP integration</span><span>Batch · SLED</span><span>Custom ABAP</span><span>PM · End-to-end testing</span></div>
 <div class="detail-grid"><article class="detail-panel surface"><h3>My Role / Implementation</h3>
 <ul><li>Managed <strong>project planning, scheduling and cross-module dependencies</strong> as project manager.</li>
 <li>Configured <strong>SD, MM, FI and CO</strong> and tested standard transactions.</li>
 <li>Worked on shared master data and <strong>end-to-end integration testing</strong>.</li>
 <li>Designed the <strong>proof of delivery (POD) process and wrote the core ABAP logic</strong>. A teammate implemented the batch job.</li>
-<li>Developed the <strong>Delivery Management CBO</strong> and integrated <strong>mapping and translation APIs</strong>.</li>
+<li>Developed a <strong>custom delivery management program</strong> and integrated <strong>mapping and translation APIs</strong>.</li>
 </ul></article>
 <article class="detail-panel surface"><h3>Project Approach</h3>
 <p>In contrast to our earlier project, which relied on custom programs, we started with <strong>standard transactions and IMG settings</strong>. We connected SD, PP, MM and FI/CO, adding custom code only where needed, such as for delivery tracking and POD.</p>
@@ -20,7 +21,7 @@
 <button type="button" class="chapter-link" data-scroll-to="nongshim-mm">04 · MM</button>
 <button type="button" class="chapter-link" data-scroll-to="nongshim-fi">05 · FI</button>
 <button type="button" class="chapter-link" data-scroll-to="nongshim-co">06 · CO</button>
-<button type="button" class="chapter-link" data-scroll-to="nongshim-delivery">07 · Delivery CBO</button>
+<button type="button" class="chapter-link" data-scroll-to="nongshim-delivery">07 · Delivery Program</button>
 <button type="button" class="chapter-link" data-scroll-to="nongshim-technical">08 · Technical Note</button>
 <button type="button" class="chapter-link" data-scroll-to="nongshim-troubleshooting">09 · Troubleshooting</button>
 </nav>
@@ -165,17 +166,17 @@
  </article>
 </div></section>
 <section class="e2e-chapter" id="nongshim-delivery" aria-labelledby="nongshim-title-7"><p class="eyebrow">CHAPTER 07</p>
-<h2 class="chapter-title" id="nongshim-title-7">07. Delivery Management CBO</h2>
+<h2 class="chapter-title" id="nongshim-title-7">07. Custom delivery management program</h2>
 <p class="chapter-intro">I developed the delivery tracking program <strong>ZNS_SD_DMGMT</strong>. It reads plant and ship-to addresses, calls translation, geocoding and routing APIs, and displays a map in the SAP GUI HTML Viewer.</p>
 <div class="capture-list"><article class="capture-step" aria-labelledby="ns-caption-20">
   <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/04_delivery_management.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Delivery tracking selection screen"><img class="capture-image" src="assets/projects/nongshim-e2e/04_delivery_management.jpg" alt="Delivery tracking selection screen" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>04_delivery_management.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 01 / 02 · SD / CBO</span><h4 id="ns-caption-20">Delivery tracking selection screen</h4>
+  <div class="capture-copy"><span class="capture-step-label">FIGURE 01 / 02 · SD / Custom ABAP</span><h4 id="ns-caption-20">Delivery tracking selection screen</h4>
 <p>The user enters a sales organization to retrieve delivery documents and their status.</p>
 <span class="capture-zoom-hint">Open full-size image</span></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-21">
   <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/05_delivery_map.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Delivery routes in ALV and HTML Viewer"><img class="capture-image" src="assets/projects/nongshim-e2e/05_delivery_map.jpg" alt="Delivery routes in ALV and HTML Viewer" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>05_delivery_map.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 02 / 02 · SD / CBO</span><h4 id="ns-caption-21">Delivery routes in ALV and HTML Viewer</h4>
+  <div class="capture-copy"><span class="capture-step-label">FIGURE 02 / 02 · SD / Custom ABAP</span><h4 id="ns-caption-21">Delivery routes in ALV and HTML Viewer</h4>
 <p>Selecting a document and item in ALV retrieves the delivery address data and displays the route in HTML Viewer.</p>
 <span class="capture-zoom-hint">Open full-size image</span></div>
  </article>

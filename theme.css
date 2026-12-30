@@ -100,13 +100,10 @@ html:lang(en) .page-title {text-wrap:balance}
 :root[data-theme="dark"] .app-summary-card p,
 :root[data-theme="dark"] .cert-card p,
 :root[data-theme="dark"] .kt-result-panel p{color:var(--muted)}
-:root[data-theme="dark"] .metric,
 :root[data-theme="dark"] .chip,
 :root[data-theme="dark"] .detail-meta span,
 :root[data-theme="dark"] .process-step,
 :root[data-theme="dark"] .chapter-facts span{background:#23354b;color:#d1e4fa;border-color:#364b63}
-:root[data-theme="dark"] .metric strong{color:var(--text)}
-:root[data-theme="dark"] .metric span,
 :root[data-theme="dark"] .project-card .project-num,
 :root[data-theme="dark"] .capture-zoom-hint{color:#a4b7ce}
 :root[data-theme="dark"] .project-card:hover{border-color:#68a7ea}
