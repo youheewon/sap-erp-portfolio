@@ -1,7 +1,7 @@
 <section class="project-app-detail">
-  <p class="eyebrow">PROJECT 03 · Personal project · Jul–Oct 2026</p>
+  <p class="page-meta">Personal project, Jul–Oct 2026</p>
   <h1 class="page-title">RAP SD O2C</h1>
-  <p class="page-lead">I consolidated SD tasks that required multiple SAP GUI transactions into <strong>two Fiori Elements apps</strong>. <strong>SO Request</strong> creates sales orders. <strong>OTC Monitor</strong> tracks orders and handles follow-on processing from delivery through billing.</p>
+  <p class="page-lead">I consolidated SD tasks that required multiple SAP GUI transactions into <strong>two Fiori Elements apps</strong>. SO Request creates sales orders. OTC Monitor tracks orders and handles follow-on processing from delivery through billing.</p>
 
   <div class="detail-meta">
     <span>CDS View</span>
@@ -14,27 +14,27 @@
   <h2 class="page-heading">Fiori Elements Apps</h2>
   <div class="app-summary-grid">
     <article class="app-summary-card surface">
-      <div class="app-summary-top"><span class="app-sequence">APP 01</span><strong>OTC Monitor</strong></div>
-      <p>Find orders in the <strong>List Report</strong>, review <strong>item-level document status</strong> on the Object Page and run <strong>delivery, picking, goods issue and billing actions</strong> for selected items.</p>
-<button type="button" class="app-summary-link" data-scroll-to="otc-monitor">Explore OTC Monitor ↓</button>
+      <div class="app-summary-top"><strong>OTC Monitor</strong></div>
+      <p>Find orders in the <strong>List Report</strong>, review item-level document status on the Object Page and run delivery, picking, goods issue and billing actions for selected items.</p>
+<button type="button" class="app-summary-link" data-scroll-to="otc-monitor">Explore OTC Monitor</button>
     </article>
     <article class="app-summary-card surface">
-      <div class="app-summary-top"><span class="app-sequence">APP 02</span><strong>SO Request</strong></div>
-      <p>This separate business object uses <strong>RAP managed draft</strong>. Users enter a header and multiple items, then run <strong>SubmitSalesOrder</strong> to create a <strong>standard SAP sales order</strong>.</p>
-<button type="button" class="app-summary-link" data-scroll-to="so-request">Explore SO Request ↓</button>
+      <div class="app-summary-top"><strong>SO Request</strong></div>
+      <p>This separate business object uses <strong>RAP managed draft</strong>. Users enter a header and multiple items, then run SubmitSalesOrder to create a standard SAP sales order.</p>
+<button type="button" class="app-summary-link" data-scroll-to="so-request">Explore SO Request</button>
     </article>
   </div>
 
   <nav class="app-chapter-nav" aria-label="Project chapters">
-    <span class="chapter-nav-label">CHAPTER</span>
-    <button type="button" class="chapter-link is-current" data-scroll-to="otc-monitor">01 · OTC Monitor</button>
-    <button type="button" class="chapter-link" data-scroll-to="so-request">02 · SO Request</button>
+    <span class="chapter-nav-label">Contents</span>
+    <button type="button" class="chapter-link is-current" data-scroll-to="otc-monitor">OTC Monitor</button>
+    <button type="button" class="chapter-link" data-scroll-to="so-request">SO Request</button>
   </nav>
+<p class="slide-note">Select any image to open it full size.</p>
   
   <section id="otc-monitor" class="app-chapter" aria-labelledby="otc-title">
-    <p class="eyebrow">CHAPTER 01 / OTC MONITOR</p>
     <h2 id="otc-title" class="chapter-title">Managing orders and follow-on SD documents</h2>
-    <p class="chapter-intro">The List Report shows one row per order. The Object Page lists items and follow-on documents. Users <strong>select items to run RAP actions</strong>. Instance feature control enables only valid actions for each status. I used <strong>standard OData APIs for delivery and goods issue</strong> and a <strong>SOAP API for billing</strong>.</p>
+    <p class="chapter-intro">The List Report shows one row per order. The Object Page lists items and follow-on documents. Users <strong>select items to run RAP actions</strong>. Instance feature control enables only valid actions for each status. I used standard OData APIs for delivery and goods issue and a SOAP API for billing.</p>
     <div class="chapter-facts"><span>List Report → Object Page</span><span>Delivery → Picking/PGI →
         Billing</span><span>Actions on selected items</span></div>
     <h3 class="gallery-heading">OTC Monitor screens <small>Order-to-Cash | SO Header List - Item Details - Delivery - PGI - Billing</small></h3>
@@ -43,64 +43,60 @@
         <div class="capture-visual">
           <a class="capture-image-link" href="assets/projects/rap-sd-o2c/1.OTC_List_report.png" target="_blank"
             rel="noopener noreferrer" aria-label="Open full-size image: List Report — Sales orders">
-            <img class="capture-image" src="assets/projects/rap-sd-o2c/1.OTC_List_report.png"
+            <img class="capture-image" width="1418" height="535" src="assets/projects/rap-sd-o2c/1.OTC_List_report.png"
               alt="List Report — Sales orders" loading="lazy" decoding="async" />
             <span class="capture-fallback" hidden>Image unavailable.<br><small>1.OTC_List_report.png</small></span>
           </a>
         </div>
         <div class="capture-copy">
-          <span class="capture-step-label">SCREEN 01 / 10 · Order lookup</span>
+          <span class="capture-step-label">Order lookup</span>
           <h4 id="capture-title-1">List Report — Sales orders</h4>
           <p>Each row represents a sales order header. Users can filter the list and review order numbers, customers and delivery status.</p>
-          <span class="capture-zoom-hint">Open full-size image</span>
         </div>
       </article>
       <article class="capture-step" aria-labelledby="capture-title-2">
         <div class="capture-visual">
           <a class="capture-image-link" href="assets/projects/rap-sd-o2c/2.OTC_Object_page.png" target="_blank"
             rel="noopener noreferrer" aria-label="Open full-size image: Object Page — Completed order">
-            <img class="capture-image" src="assets/projects/rap-sd-o2c/2.OTC_Object_page.png"
+            <img class="capture-image" width="1410" height="679" src="assets/projects/rap-sd-o2c/2.OTC_Object_page.png"
               alt="Object Page — Completed order" loading="lazy" decoding="async" />
             <span class="capture-fallback" hidden>Image unavailable.<br><small>2.OTC_Object_page.png</small></span>
           </a>
         </div>
         <div class="capture-copy">
-          <span class="capture-step-label">SCREEN 02 / 10 · Order lookup</span>
+          <span class="capture-step-label">Order lookup</span>
           <h4 id="capture-title-2">Object Page — Completed order</h4>
           <p>Sales order 32935 shows its header and two items together, including delivery, goods issue and billing statuses and follow-on document numbers.</p>
-          <span class="capture-zoom-hint">Open full-size image</span>
         </div>
       </article>
       <article class="capture-step" aria-labelledby="capture-title-3">
         <div class="capture-visual">
           <a class="capture-image-link" href="assets/projects/rap-sd-o2c/3.OTC_Object_page2.png" target="_blank"
             rel="noopener noreferrer" aria-label="Open full-size image: Initial order status">
-            <img class="capture-image" src="assets/projects/rap-sd-o2c/3.OTC_Object_page2.png" alt="Initial order status"
+            <img class="capture-image" width="1411" height="658" src="assets/projects/rap-sd-o2c/3.OTC_Object_page2.png" alt="Initial order status"
               loading="lazy" decoding="async" />
             <span class="capture-fallback" hidden>Image unavailable.<br><small>3.OTC_Object_page2.png</small></span>
           </a>
         </div>
         <div class="capture-copy">
-          <span class="capture-step-label">SCREEN 03 / 10 · Before processing</span>
+          <span class="capture-step-label">Before processing</span>
           <h4 id="capture-title-3">Initial order status</h4>
           <p>In a second example, sales order 32936 has two items awaiting delivery creation, goods issue and billing.</p>
-          <span class="capture-zoom-hint">Open full-size image</span>
         </div>
       </article>
       <article class="capture-step" aria-labelledby="capture-title-4">
         <div class="capture-visual">
           <a class="capture-image-link" href="assets/projects/rap-sd-o2c/3.OTC_Object_page_of_Item.png" target="_blank"
             rel="noopener noreferrer" aria-label="Open full-size image: Inspecting a sales order item">
-            <img class="capture-image" src="assets/projects/rap-sd-o2c/3.OTC_Object_page_of_Item.png"
+            <img class="capture-image" width="1423" height="500" src="assets/projects/rap-sd-o2c/3.OTC_Object_page_of_Item.png"
               alt="Inspecting a sales order item" loading="lazy" decoding="async" />
             <span class="capture-fallback" hidden>Image unavailable.<br><small>3.OTC_Object_page_of_Item.png</small></span>
           </a>
         </div>
         <div class="capture-copy">
-          <span class="capture-step-label">SCREEN 04 / 10 · Item details</span>
+          <span class="capture-step-label">Item details</span>
           <h4 id="capture-title-4">Inspecting a sales order item</h4>
           <p>The Object Page shows the material, order quantity and follow-on document status for an individual item.</p>
-          <span class="capture-zoom-hint">Open full-size image</span>
         </div>
       </article>
       <article class="capture-step" aria-labelledby="capture-title-5">
@@ -108,33 +104,31 @@
           <a class="capture-image-link"
             href="assets/projects/rap-sd-o2c/5.OTC_Create_Delivery_Action_Feature_Instance.png" target="_blank"
             rel="noopener noreferrer" aria-label="Open full-size image: Enabling Create Delivery">
-            <img class="capture-image"
+            <img class="capture-image" width="1412" height="665"
               src="assets/projects/rap-sd-o2c/5.OTC_Create_Delivery_Action_Feature_Instance.png"
               alt="Enabling Create Delivery" loading="lazy" decoding="async" />
             <span class="capture-fallback" hidden>Image unavailable.<br><small>5.OTC_Create_Delivery_Action_Feature_Instance.png</small></span>
           </a>
         </div>
         <div class="capture-copy">
-          <span class="capture-step-label">SCREEN 05 / 10 · Delivery</span>
+          <span class="capture-step-label">Delivery</span>
           <h4 id="capture-title-5">Enabling Create Delivery</h4>
           <p>Selecting an item without a delivery enables Create Delivery. I implemented instance feature control to determine which actions are available for each document status.</p>
-          <span class="capture-zoom-hint">Open full-size image</span>
         </div>
       </article>
       <article class="capture-step" aria-labelledby="capture-title-6">
         <div class="capture-visual">
           <a class="capture-image-link" href="assets/projects/rap-sd-o2c/6.OTC_Success_Create_Delivery.png"
             target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Delivery creation result">
-            <img class="capture-image" src="assets/projects/rap-sd-o2c/6.OTC_Success_Create_Delivery.png"
+            <img class="capture-image" width="1412" height="816" src="assets/projects/rap-sd-o2c/6.OTC_Success_Create_Delivery.png"
               alt="Delivery creation result" loading="lazy" decoding="async" />
             <span class="capture-fallback" hidden>Image unavailable.<br><small>6.OTC_Success_Create_Delivery.png</small></span>
           </a>
         </div>
         <div class="capture-copy">
-          <span class="capture-step-label">SCREEN 06 / 10 · Delivery</span>
+          <span class="capture-step-label">Delivery</span>
           <h4 id="capture-title-6">Delivery creation result</h4>
           <p>A success message shows the delivery number. The app reports the result for each selected item.</p>
-          <span class="capture-zoom-hint">Open full-size image</span>
         </div>
       </article>
       <article class="capture-step" aria-labelledby="capture-title-7">
@@ -142,33 +136,31 @@
           <a class="capture-image-link"
             href="assets/projects/rap-sd-o2c/7.OTC_Picking_and_PGI_Action_Feature_Instance.png" target="_blank"
             rel="noopener noreferrer" aria-label="Open full-size image: Enabling Post Goods Issue">
-            <img class="capture-image"
+            <img class="capture-image" width="1411" height="715"
               src="assets/projects/rap-sd-o2c/7.OTC_Picking_and_PGI_Action_Feature_Instance.png"
               alt="Enabling Post Goods Issue" loading="lazy" decoding="async" />
             <span class="capture-fallback" hidden>Image unavailable.<br><small>7.OTC_Picking_and_PGI_Action_Feature_Instance.png</small></span>
           </a>
         </div>
         <div class="capture-copy">
-          <span class="capture-step-label">SCREEN 07 / 10 · Picking / PGI</span>
+          <span class="capture-step-label">Picking / PGI</span>
           <h4 id="capture-title-7">Enabling Post Goods Issue</h4>
           <p>After the delivery is created, the PGI status is still open, so Post Goods Issue becomes available.</p>
-          <span class="capture-zoom-hint">Open full-size image</span>
         </div>
       </article>
       <article class="capture-step" aria-labelledby="capture-title-8">
         <div class="capture-visual">
           <a class="capture-image-link" href="assets/projects/rap-sd-o2c/8.OTC_Success_Picking_and_PGI.png"
             target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Picking and goods issue results">
-            <img class="capture-image" src="assets/projects/rap-sd-o2c/8.OTC_Success_Picking_and_PGI.png"
+            <img class="capture-image" width="1405" height="740" src="assets/projects/rap-sd-o2c/8.OTC_Success_Picking_and_PGI.png"
               alt="Picking and goods issue results" loading="lazy" decoding="async" />
             <span class="capture-fallback" hidden>Image unavailable.<br><small>8.OTC_Success_Picking_and_PGI.png</small></span>
           </a>
         </div>
         <div class="capture-copy">
-          <span class="capture-step-label">SCREEN 08 / 10 · Picking / PGI</span>
+          <span class="capture-step-label">Picking / PGI</span>
           <h4 id="capture-title-8">Picking and goods issue results</h4>
           <p>After the standard OData API completes picking and posts goods issue, the app displays a confirmation and the item’s PGI status changes to Issued.</p>
-          <span class="capture-zoom-hint">Open full-size image</span>
         </div>
       </article>
       <article class="capture-step" aria-labelledby="capture-title-9">
@@ -176,38 +168,35 @@
           <a class="capture-image-link"
             href="assets/projects/rap-sd-o2c/9.OTC_Create_Billing_Action_Feature_Instance.png" target="_blank"
             rel="noopener noreferrer" aria-label="Open full-size image: Enabling Create Billing">
-            <img class="capture-image" src="assets/projects/rap-sd-o2c/9.OTC_Create_Billing_Action_Feature_Instance.png"
+            <img class="capture-image" width="1414" height="696" src="assets/projects/rap-sd-o2c/9.OTC_Create_Billing_Action_Feature_Instance.png"
               alt="Enabling Create Billing" loading="lazy" decoding="async" />
             <span class="capture-fallback" hidden>Image unavailable.<br><small>9.OTC_Create_Billing_Action_Feature_Instance.png</small></span>
           </a>
         </div>
         <div class="capture-copy">
-          <span class="capture-step-label">SCREEN 09 / 10 · Billing</span>
+          <span class="capture-step-label">Billing</span>
           <h4 id="capture-title-9">Enabling Create Billing</h4>
           <p>Billing becomes available after goods issue. When multiple selected items share a delivery, the action references that delivery only once.</p>
-          <span class="capture-zoom-hint">Open full-size image</span>
         </div>
       </article>
       <article class="capture-step" aria-labelledby="capture-title-10">
         <div class="capture-visual">
           <a class="capture-image-link" href="assets/projects/rap-sd-o2c/10.OTC_Success_Create_Billing.png"
             target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Billing request and status">
-            <img class="capture-image" src="assets/projects/rap-sd-o2c/10.OTC_Success_Create_Billing.png"
+            <img class="capture-image" width="1410" height="761" src="assets/projects/rap-sd-o2c/10.OTC_Success_Create_Billing.png"
               alt="Billing request and status" loading="lazy" decoding="async" />
             <span class="capture-fallback" hidden>Image unavailable.<br><small>10.OTC_Success_Create_Billing.png</small></span>
           </a>
         </div>
         <div class="capture-copy">
-          <span class="capture-step-label">SCREEN 10 / 10 · Billing</span>
+          <span class="capture-step-label">Billing</span>
           <h4 id="capture-title-10">Billing request and status</h4>
           <p>An information message confirms receipt of the asynchronous SOAP request. The screen also shows the item-level status after it changes to Billed.</p>
-          <span class="capture-zoom-hint">Open full-size image</span>
         </div>
       </article>
     </div>
   </section>
   <section id="so-request" class="app-chapter" aria-labelledby="so-title">
-    <p class="eyebrow">CHAPTER 02 / SO REQUEST</p>
     <h2 id="so-title" class="chapter-title">Creating sales orders with RAP draft</h2>
     <p class="chapter-intro">I separated order creation from OTC Monitor. SO Request manages a header and multiple items as a draft. <strong>SubmitSalesOrder</strong> creates a standard SAP sales order that users can then find in OTC Monitor. The apps share order data without automatically navigating between screens.</p>
     <div class="chapter-facts"><span>RAP Managed Draft</span><span>One header, multiple items</span><span>SubmitSalesOrder
@@ -216,74 +205,69 @@
     <div class="capture-list"><article class="capture-step" aria-labelledby="so-capture-title-1">
   <div class="capture-visual">
     <a class="capture-image-link" href="assets/projects/rap-sd-o2c/1.Create_Sales_Order_Using_Draft_Action.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Entering header and item data and creating an order">
-      <img class="capture-image" src="assets/projects/rap-sd-o2c/1.Create_Sales_Order_Using_Draft_Action.png" alt="Entering header and item data and creating an order" loading="lazy" decoding="async" />
+      <img class="capture-image" width="1413" height="755" src="assets/projects/rap-sd-o2c/1.Create_Sales_Order_Using_Draft_Action.png" alt="Entering header and item data and creating an order" loading="lazy" decoding="async" />
       <span class="capture-fallback" hidden>Image unavailable.<br><small>1.Create_Sales_Order_Using_Draft_Action.png</small></span>
     </a>
   </div>
   <div class="capture-copy">
-    <span class="capture-step-label">SCREEN 01 / 05 · Entry / Action</span>
+    <span class="capture-step-label">Entry / Action</span>
     <h4 id="so-capture-title-1">Entering header and item data and creating an order</h4>
-    <p>Users enter one header and multiple items in a managed draft. The top <strong>Create Sales Order</strong> action creates the standard order. The bottom Create button saves the draft; the university environment did not allow changing its default UI5 label.</p>
-    <span class="capture-zoom-hint">Open full-size image</span>
+    <p>Users enter one header and multiple items in a managed draft. The top Create Sales Order action creates the standard order. The bottom Create button saves the draft; the university environment did not allow changing its default UI5 label.</p>
   </div>
 </article>
 <article class="capture-step capture-step--detail" aria-labelledby="so-capture-title-2">
   <div class="capture-visual">
     <a class="capture-image-link" href="assets/projects/rap-sd-o2c/1-1.Draft_updated.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Draft updated — Changes saved">
-      <img class="capture-image" src="assets/projects/rap-sd-o2c/1-1.Draft_updated.png" alt="Draft updated — Changes saved" loading="lazy" decoding="async" />
+      <img class="capture-image" width="298" height="47" src="assets/projects/rap-sd-o2c/1-1.Draft_updated.png" alt="Draft updated — Changes saved" loading="lazy" decoding="async" />
       <span class="capture-fallback" hidden>Image unavailable.<br><small>1-1.Draft_updated.png</small></span>
     </a>
   </div>
   <div class="capture-copy">
-    <span class="capture-step-label">SCREEN 02 / 05 · Draft status</span>
+    <span class="capture-step-label">Draft status</span>
     <h4 id="so-capture-title-2">Draft updated — Changes saved</h4>
     <p>This message confirms that the draft has been updated, not that a standard sales order exists. The bottom Create button saves the draft and retains the default UI5 label.</p>
-    <span class="capture-zoom-hint">Open full-size image</span>
   </div>
 </article>
 <article class="capture-step capture-step--detail" aria-labelledby="so-capture-title-3">
   <div class="capture-visual">
     <a class="capture-image-link" href="assets/projects/rap-sd-o2c/1-2.Updating_draft.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Updating draft — Save in progress">
-      <img class="capture-image" src="assets/projects/rap-sd-o2c/1-2.Updating_draft.png" alt="Updating draft — Save in progress" loading="lazy" decoding="async" />
+      <img class="capture-image" width="311" height="48" src="assets/projects/rap-sd-o2c/1-2.Updating_draft.png" alt="Updating draft — Save in progress" loading="lazy" decoding="async" />
       <span class="capture-fallback" hidden>Image unavailable.<br><small>1-2.Updating_draft.png</small></span>
     </a>
   </div>
   <div class="capture-copy">
-    <span class="capture-step-label">SCREEN 03 / 05 · Draft status</span>
+    <span class="capture-step-label">Draft status</span>
     <h4 id="so-capture-title-3">Updating draft — Save in progress</h4>
     <p>When a user edits the header or items, the status shows that changes are being saved before leaving the page.</p>
-    <span class="capture-zoom-hint">Open full-size image</span>
   </div>
 </article>
 <article class="capture-step" aria-labelledby="so-capture-title-4">
   <div class="capture-visual">
     <a class="capture-image-link" href="assets/projects/rap-sd-o2c/2.Disabled_at_Already_Created_draft_SO.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Disabling Create Sales Order">
-      <img class="capture-image" src="assets/projects/rap-sd-o2c/2.Disabled_at_Already_Created_draft_SO.png" alt="Disabling Create Sales Order" loading="lazy" decoding="async" />
+      <img class="capture-image" width="1412" height="754" src="assets/projects/rap-sd-o2c/2.Disabled_at_Already_Created_draft_SO.png" alt="Disabling Create Sales Order" loading="lazy" decoding="async" />
       <span class="capture-fallback" hidden>Image unavailable.<br><small>2.Disabled_at_Already_Created_draft_SO.png</small></span>
     </a>
   </div>
   <div class="capture-copy">
-    <span class="capture-step-label">SCREEN 04 / 05 · Action status</span>
+    <span class="capture-step-label">Action status</span>
     <h4 id="so-capture-title-4">Disabling Create Sales Order</h4>
     <p>The action is disabled once an order has been created, preventing duplicate submissions. The bottom Create button is a separate draft control with the default UI5 label.</p>
-    <span class="capture-zoom-hint">Open full-size image</span>
   </div>
 </article>
 <article class="capture-step" aria-labelledby="so-capture-title-5">
   <div class="capture-visual">
     <a class="capture-image-link" href="assets/projects/rap-sd-o2c/3.Created_SO.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Finding the new standard sales order">
-      <img class="capture-image" src="assets/projects/rap-sd-o2c/3.Created_SO.png" alt="Finding the new standard sales order" loading="lazy" decoding="async" />
+      <img class="capture-image" width="1405" height="642" src="assets/projects/rap-sd-o2c/3.Created_SO.png" alt="Finding the new standard sales order" loading="lazy" decoding="async" />
       <span class="capture-fallback" hidden>Image unavailable.<br><small>3.Created_SO.png</small></span>
     </a>
   </div>
   <div class="capture-copy">
-    <span class="capture-step-label">SCREEN 05 / 05 · Result</span>
+    <span class="capture-step-label">Result</span>
     <h4 id="so-capture-title-5">Finding the new standard sales order</h4>
     <p>OTC Monitor lists standard sales order 32939, created through SO Request. Both apps use the saved order data; the user opens the monitor separately.</p>
-    <span class="capture-zoom-hint">Open full-size image</span>
   </div>
 </article>
 </div>
   </section>
-  <div class="app-project-back"><a class="action-link" href="#/projects">← All Projects</a></div>
+  <div class="app-project-back"><a class="action-link" href="#/projects">All projects</a></div>
 </section>

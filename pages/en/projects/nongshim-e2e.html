@@ -1,222 +1,196 @@
 <section class="project-app-detail e2e-page nongshim-page">
-<p class="eyebrow">PROJECT 01 · Team of 6 · Project manager</p>
+<p class="page-meta">Team of 6, project manager</p>
 <h1 class="page-title">Nongshim: End-to-End SAP Process</h1>
-<p class="page-lead">For this <strong>university SAP project</strong>, we modeled food manufacturing using public information about Nongshim. We did not deploy a system for the company. We used <strong>standard SAP transactions and configuration</strong> wherever possible and built <strong>custom ABAP programs</strong> for specific gaps.</p>
-  <p class="slide-note">Slides are in Korean; captions summarize each screen.</p>
+<p class="page-lead">For this <strong>university SAP project</strong>, we modeled food manufacturing using public information about Nongshim. We did not deploy a system for the company. We used standard SAP transactions and configuration wherever possible and built custom ABAP programs for specific gaps.</p>
 <div class="detail-meta"><span>SAP Standard</span><span>SD / MM / FI / CO Configuration</span><span>PP integration</span><span>Batch · SLED</span><span>Custom ABAP</span><span>PM · End-to-end testing</span></div>
 <div class="detail-grid"><article class="detail-panel surface"><h3>My Role / Implementation</h3>
 <ul><li>Managed <strong>project planning, scheduling and cross-module dependencies</strong> as project manager.</li>
 <li>Configured <strong>SD, MM, FI and CO</strong> and tested standard transactions.</li>
 <li>Worked on shared master data and <strong>end-to-end integration testing</strong>.</li>
 <li>Designed the <strong>proof of delivery (POD) process and wrote the core ABAP logic</strong>. A teammate implemented the batch job.</li>
-<li>Developed a <strong>custom delivery management program</strong> and integrated <strong>mapping and translation APIs</strong>.</li>
+<li>Developed a <strong>custom delivery management program</strong> and integrated mapping and translation APIs.</li>
 </ul></article>
 <article class="detail-panel surface"><h3>Project Approach</h3>
 <p>In contrast to our earlier project, which relied on custom programs, we started with <strong>standard transactions and IMG settings</strong>. We connected SD, PP, MM and FI/CO, adding custom code only where needed, such as for delivery tracking and POD.</p>
 </article>
 </div>
-<nav class="e2e-section-nav" aria-label="Project chapters"><span class="e2e-nav-label">CHAPTER</span><button type="button" class="chapter-link is-current" data-scroll-to="nongshim-overview">01 · Design / Schedule</button>
-<button type="button" class="chapter-link" data-scroll-to="nongshim-sd">02 · SD</button>
-<button type="button" class="chapter-link" data-scroll-to="nongshim-pp">03 · PP</button>
-<button type="button" class="chapter-link" data-scroll-to="nongshim-mm">04 · MM</button>
-<button type="button" class="chapter-link" data-scroll-to="nongshim-fi">05 · FI</button>
-<button type="button" class="chapter-link" data-scroll-to="nongshim-co">06 · CO</button>
-<button type="button" class="chapter-link" data-scroll-to="nongshim-delivery">07 · Delivery Program</button>
-<button type="button" class="chapter-link" data-scroll-to="nongshim-technical">08 · Technical Note</button>
-<button type="button" class="chapter-link" data-scroll-to="nongshim-troubleshooting">09 · Troubleshooting</button>
+<nav class="e2e-section-nav" aria-label="Project chapters"><span class="e2e-nav-label">Contents</span><button type="button" class="chapter-link is-current" data-scroll-to="nongshim-overview">Design / Schedule</button>
+<button type="button" class="chapter-link" data-scroll-to="nongshim-sd">SD</button>
+<button type="button" class="chapter-link" data-scroll-to="nongshim-pp">PP</button>
+<button type="button" class="chapter-link" data-scroll-to="nongshim-mm">MM</button>
+<button type="button" class="chapter-link" data-scroll-to="nongshim-fi">FI</button>
+<button type="button" class="chapter-link" data-scroll-to="nongshim-co">CO</button>
+<button type="button" class="chapter-link" data-scroll-to="nongshim-delivery">Delivery Program</button>
+<button type="button" class="chapter-link" data-scroll-to="nongshim-technical">Technical Note</button>
+<button type="button" class="chapter-link" data-scroll-to="nongshim-troubleshooting">Troubleshooting</button>
 </nav>
-<section class="e2e-chapter" id="nongshim-overview" aria-labelledby="nongshim-title-1"><p class="eyebrow">CHAPTER 01</p>
-<h2 class="chapter-title" id="nongshim-title-1">01. Process design and scheduling</h2>
-<p class="chapter-intro">I used public information about Nongshim’s operations, plants and distribution network to <strong>design the end-to-end process</strong>. I planned project milestones, module schedules, shared IMG settings, <strong>interface checks and final integration tests</strong>.</p>
+<p class="slide-note">Slides are in Korean; captions summarize each screen. Select any image to open it full size.</p>
+<section class="e2e-chapter" id="nongshim-overview" aria-labelledby="nongshim-title-1">
+<h2 class="chapter-title" id="nongshim-title-1">Process design and scheduling</h2>
+<p class="chapter-intro">I used public information about Nongshim’s operations, plants and distribution network to <strong>design the end-to-end process</strong>. I planned project milestones, module schedules, shared IMG settings, interface checks and final integration tests.</p>
 <div class="capture-list"><article class="capture-step" aria-labelledby="ns-caption-1">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/00_project_schedule.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Project schedule"><img class="capture-image" src="assets/projects/nongshim-e2e/00_project_schedule.jpg" alt="Project schedule" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>00_project_schedule.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 01 / 03 · PM / Schedule</span><h4 id="ns-caption-1">Project schedule</h4>
-<p>The original August–December plan covered design, analysis, <strong>IMG configuration, module development and integration testing</strong>. The final chapter explains how I handled delays.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/00_project_schedule.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Project schedule"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/00_project_schedule.jpg" alt="Project schedule" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>00_project_schedule.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">PM / Schedule</span><h4 id="ns-caption-1">Project schedule</h4>
+<p>The original August–December plan covered design, analysis, IMG configuration, module development and integration testing. The final chapter explains how I handled delays.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-2">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/01_sap_org_structure.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: SAP organizational structure"><img class="capture-image" src="assets/projects/nongshim-e2e/01_sap_org_structure.jpg" alt="SAP organizational structure" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>01_sap_org_structure.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 02 / 03 · Process design</span><h4 id="ns-caption-2">SAP organizational structure</h4>
-<p>I modeled the scenario using <strong>company code NS01, plants PN10 and PN20</strong>, sales organization SO10 and controlling area N100.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/01_sap_org_structure.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: SAP organizational structure"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/01_sap_org_structure.jpg" alt="SAP organizational structure" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>01_sap_org_structure.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">Process design</span><h4 id="ns-caption-2">SAP organizational structure</h4>
+<p>I modeled the scenario using company code NS01, plants PN10 and PN20, sales organization SO10 and controlling area N100.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-3">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/02_e2e_process.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: End-to-end process flow"><img class="capture-image" src="assets/projects/nongshim-e2e/02_e2e_process.jpg" alt="End-to-end process flow" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>02_e2e_process.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 03 / 03 · Process design</span><h4 id="ns-caption-3">End-to-end process flow</h4>
-<p>I mapped the team’s workflow from <strong>sales order demand, MRP and procurement</strong> through production, inventory, delivery, billing and <strong>FI/CO integration</strong>, including the steps that required custom code.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/02_e2e_process.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: End-to-end process flow"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/02_e2e_process.jpg" alt="End-to-end process flow" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>02_e2e_process.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">Process design</span><h4 id="ns-caption-3">End-to-end process flow</h4>
+<p>I mapped the team’s workflow from sales order demand, MRP and procurement through production, inventory, delivery, billing and FI/CO integration, including the steps that required custom code.</p></div>
  </article>
 </div></section>
-<section class="e2e-chapter" id="nongshim-sd" aria-labelledby="nongshim-title-2"><p class="eyebrow">CHAPTER 02</p>
-<h2 class="chapter-title" id="nongshim-title-2">02. SD — Sales & Distribution</h2>
+<section class="e2e-chapter" id="nongshim-sd" aria-labelledby="nongshim-title-2">
+<h2 class="chapter-title" id="nongshim-title-2">SD — Sales & Distribution</h2>
 <p class="chapter-intro">I used standard transactions and IMG settings to configure sales orders, pricing, outbound delivery and billing. Since our university environment could not easily connect to a carrier, I implemented POD in a custom program.</p>
 <div class="capture-list"><article class="capture-step" aria-labelledby="ns-caption-4">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/08_sd_sales_order.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Creating a sales order — VA01"><img class="capture-image" src="assets/projects/nongshim-e2e/08_sd_sales_order.jpg" alt="Creating a sales order — VA01" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>08_sd_sales_order.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 01 / 04 · SD</span><h4 id="ns-caption-4">Creating a sales order — VA01</h4>
-<p>I entered the sold-to party and item data to create an order, applying partner functions and availability checks (ATP).</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/08_sd_sales_order.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Creating a sales order — VA01"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/08_sd_sales_order.jpg" alt="Creating a sales order — VA01" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>08_sd_sales_order.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">SD</span><h4 id="ns-caption-4">Creating a sales order — VA01</h4>
+<p>I entered the sold-to party and item data to create an order, applying partner functions and availability checks (ATP).</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-5">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/09_sd_pricing_conditions.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Pricing procedure and conditions"><img class="capture-image" src="assets/projects/nongshim-e2e/09_sd_pricing_conditions.jpg" alt="Pricing procedure and conditions" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>09_sd_pricing_conditions.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 02 / 04 · SD</span><h4 id="ns-caption-5">Pricing procedure and conditions</h4>
-<p>I configured pricing procedure ZNSPD1 and checked that prices, discounts and freight charges appeared on the correct order items.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/09_sd_pricing_conditions.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Pricing procedure and conditions"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/09_sd_pricing_conditions.jpg" alt="Pricing procedure and conditions" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>09_sd_pricing_conditions.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">SD</span><h4 id="ns-caption-5">Pricing procedure and conditions</h4>
+<p>I configured pricing procedure ZNSPD1 and checked that prices, discounts and freight charges appeared on the correct order items.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-6">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/10_sd_outbound_delivery.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Outbound Delivery — VL01N"><img class="capture-image" src="assets/projects/nongshim-e2e/10_sd_outbound_delivery.jpg" alt="Outbound Delivery — VL01N" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>10_sd_outbound_delivery.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 03 / 04 · SD</span><h4 id="ns-caption-6">Outbound Delivery — VL01N</h4>
-<p>I created an outbound delivery with reference to the sales order, using shipping settings such as the shipping point.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/10_sd_outbound_delivery.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Outbound Delivery — VL01N"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/10_sd_outbound_delivery.jpg" alt="Outbound Delivery — VL01N" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>10_sd_outbound_delivery.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">SD</span><h4 id="ns-caption-6">Outbound Delivery — VL01N</h4>
+<p>I created an outbound delivery with reference to the sales order, using shipping settings such as the shipping point.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-7">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/11_sd_billing.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Billing — VF01"><img class="capture-image" src="assets/projects/nongshim-e2e/11_sd_billing.jpg" alt="Billing — VF01" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>11_sd_billing.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 04 / 04 · SD</span><h4 id="ns-caption-7">Billing — VF01</h4>
-<p>I created a billing document from the delivery and checked revenue account determination and the posting to FI-AR.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/11_sd_billing.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Billing — VF01"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/11_sd_billing.jpg" alt="Billing — VF01" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>11_sd_billing.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">SD</span><h4 id="ns-caption-7">Billing — VF01</h4>
+<p>I created a billing document from the delivery and checked revenue account determination and the posting to FI-AR.</p></div>
  </article>
 </div><h3 class="gallery-heading">POD program — Design and core ABAP logic</h3>
 <p class="chapter-intro e2e-subintro">I designed the feature and wrote the core ABAP logic. A teammate handled the batch job. The original slides list contributors by assigned role.</p>
 <div class="capture-list"><article class="capture-step" aria-labelledby="ns-caption-8">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/12_pod_overview.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Deliveries and items eligible for POD"><img class="capture-image" src="assets/projects/nongshim-e2e/12_pod_overview.jpg" alt="Deliveries and items eligible for POD" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>12_pod_overview.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 01 / 03 · SD / POD</span><h4 id="ns-caption-8">Deliveries and items eligible for POD</h4>
-<p>The initial dispatch list shows delivery headers, items, POD eligibility and processing status.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/12_pod_overview.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Deliveries and items eligible for POD"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/12_pod_overview.jpg" alt="Deliveries and items eligible for POD" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>12_pod_overview.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">SD / POD</span><h4 id="ns-caption-8">Deliveries and items eligible for POD</h4>
+<p>The initial dispatch list shows delivery headers, items, POD eligibility and processing status.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-9">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/13_pod_execution.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Confirming delivery and updating status"><img class="capture-image" src="assets/projects/nongshim-e2e/13_pod_execution.jpg" alt="Confirming delivery and updating status" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>13_pod_execution.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 02 / 03 · SD / POD</span><h4 id="ns-caption-9">Confirming delivery and updating status</h4>
-<p>The program confirms POD for a selected delivery and displays the result. It alerts the user if the document has already been processed.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/13_pod_execution.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Confirming delivery and updating status"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/13_pod_execution.jpg" alt="Confirming delivery and updating status" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>13_pod_execution.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">SD / POD</span><h4 id="ns-caption-9">Confirming delivery and updating status</h4>
+<p>The program confirms POD for a selected delivery and displays the result. It alerts the user if the document has already been processed.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-10">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/14_pod_bdc_pgi.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Posting goods issue after POD — BDC"><img class="capture-image" src="assets/projects/nongshim-e2e/14_pod_bdc_pgi.jpg" alt="Posting goods issue after POD — BDC" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>14_pod_bdc_pgi.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 03 / 03 · SD / POD</span><h4 id="ns-caption-10">Posting goods issue after POD — BDC</h4>
-<p>After POD confirmation, the program uses BDC to run Post Goods Issue in VL02N. The slide covers the BDC step, not the batch job implementation.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/14_pod_bdc_pgi.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Posting goods issue after POD — BDC"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/14_pod_bdc_pgi.jpg" alt="Posting goods issue after POD — BDC" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>14_pod_bdc_pgi.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">SD / POD</span><h4 id="ns-caption-10">Posting goods issue after POD — BDC</h4>
+<p>After POD confirmation, the program uses BDC to run Post Goods Issue in VL02N. The slide covers the BDC step, not the batch job implementation.</p></div>
  </article>
 </div></section>
-<section class="e2e-chapter" id="nongshim-pp" aria-labelledby="nongshim-title-3"><p class="eyebrow">CHAPTER 03</p>
-<h2 class="chapter-title" id="nongshim-title-3">03. PP — Production Planning</h2>
+<section class="e2e-chapter" id="nongshim-pp" aria-labelledby="nongshim-title-3">
+<h2 class="chapter-title" id="nongshim-title-3">PP — Production Planning</h2>
 <p class="chapter-intro">MRP connects demand from SD to purchasing in MM and to production planning. A teammate handled the detailed PP implementation; the screens below show how it fit into our shared workflow.</p>
 <div class="capture-list"><article class="capture-step" aria-labelledby="ns-caption-11">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/15_pp_mrp.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Running MRP — MD01N"><img class="capture-image" src="assets/projects/nongshim-e2e/15_pp_mrp.jpg" alt="Running MRP — MD01N" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>15_pp_mrp.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 01 / 01 · PP</span><h4 id="ns-caption-11">Running MRP — MD01N</h4>
-<p>The team ran MRP against demand to generate planned orders and plan material procurement.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/15_pp_mrp.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Running MRP — MD01N"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/15_pp_mrp.jpg" alt="Running MRP — MD01N" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>15_pp_mrp.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">PP</span><h4 id="ns-caption-11">Running MRP — MD01N</h4>
+<p>The team ran MRP against demand to generate planned orders and plan material procurement.</p></div>
  </article>
 </div></section>
-<section class="e2e-chapter" id="nongshim-mm" aria-labelledby="nongshim-title-4"><p class="eyebrow">CHAPTER 04</p>
-<h2 class="chapter-title" id="nongshim-title-4">04. MM — Materials Management</h2>
+<section class="e2e-chapter" id="nongshim-mm" aria-labelledby="nongshim-title-4">
+<h2 class="chapter-title" id="nongshim-title-4">MM — Materials Management</h2>
 <p class="chapter-intro">I ran the standard process from purchase order creation through goods receipt, quality inspection and invoice verification. For the food manufacturing scenario, I applied batch management and shelf life expiration dates (SLED) and checked material valuation and stock movements.</p>
 <div class="capture-list"><article class="capture-step" aria-labelledby="ns-caption-12">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/16_mm_purchase_order.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Purchase Order — ME21N"><img class="capture-image" src="assets/projects/nongshim-e2e/16_mm_purchase_order.jpg" alt="Purchase Order — ME21N" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>16_mm_purchase_order.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 01 / 04 · MM</span><h4 id="ns-caption-12">Purchase Order — ME21N</h4>
-<p>I created a purchase order with reference to a purchase requisition, using purchasing organization and material master data.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/16_mm_purchase_order.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Purchase Order — ME21N"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/16_mm_purchase_order.jpg" alt="Purchase Order — ME21N" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>16_mm_purchase_order.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">MM</span><h4 id="ns-caption-12">Purchase Order — ME21N</h4>
+<p>I created a purchase order with reference to a purchase requisition, using purchasing organization and material master data.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-13">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/17_mm_goods_receipt.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Goods Receipt — MIGO"><img class="capture-image" src="assets/projects/nongshim-e2e/17_mm_goods_receipt.jpg" alt="Goods Receipt — MIGO" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>17_mm_goods_receipt.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 02 / 04 · MM</span><h4 id="ns-caption-13">Goods Receipt — MIGO</h4>
-<p>I posted goods receipt against the purchase order, entered the batch and SLED, and checked the inventory and accounting impact.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/17_mm_goods_receipt.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Goods Receipt — MIGO"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/17_mm_goods_receipt.jpg" alt="Goods Receipt — MIGO" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>17_mm_goods_receipt.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">MM</span><h4 id="ns-caption-13">Goods Receipt — MIGO</h4>
+<p>I posted goods receipt against the purchase order, entered the batch and SLED, and checked the inventory and accounting impact.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-14">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/18_mm_quality_inspection.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Quality Inspection — QA32"><img class="capture-image" src="assets/projects/nongshim-e2e/18_mm_quality_inspection.jpg" alt="Quality Inspection — QA32" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>18_mm_quality_inspection.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 03 / 04 · MM</span><h4 id="ns-caption-14">Quality Inspection — QA32</h4>
-<p>I reviewed stock in quality inspection after receipt and verified how the inspection result affected stock status.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/18_mm_quality_inspection.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Quality Inspection — QA32"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/18_mm_quality_inspection.jpg" alt="Quality Inspection — QA32" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>18_mm_quality_inspection.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">MM</span><h4 id="ns-caption-14">Quality Inspection — QA32</h4>
+<p>I reviewed stock in quality inspection after receipt and verified how the inspection result affected stock status.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-15">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/19_mm_invoice_verification.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Invoice Verification — MIRO"><img class="capture-image" src="assets/projects/nongshim-e2e/19_mm_invoice_verification.jpg" alt="Invoice Verification — MIRO" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>19_mm_invoice_verification.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 04 / 04 · MM</span><h4 id="ns-caption-15">Invoice Verification — MIRO</h4>
-<p>I verified the invoice against the purchasing document after goods receipt and checked the resulting payable.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/19_mm_invoice_verification.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Invoice Verification — MIRO"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/19_mm_invoice_verification.jpg" alt="Invoice Verification — MIRO" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>19_mm_invoice_verification.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">MM</span><h4 id="ns-caption-15">Invoice Verification — MIRO</h4>
+<p>I verified the invoice against the purchasing document after goods receipt and checked the resulting payable.</p></div>
  </article>
 </div></section>
-<section class="e2e-chapter" id="nongshim-fi" aria-labelledby="nongshim-title-5"><p class="eyebrow">CHAPTER 05</p>
-<h2 class="chapter-title" id="nongshim-title-5">05. FI — Financial Accounting</h2>
+<section class="e2e-chapter" id="nongshim-fi" aria-labelledby="nongshim-title-5">
+<h2 class="chapter-title" id="nongshim-title-5">FI — Financial Accounting</h2>
 <p class="chapter-intro">I selected these three screens to show how SD and MM documents affect accounting: customer balances, vendor open item clearing and profit center amounts.</p>
 <div class="capture-list"><article class="capture-step" aria-labelledby="ns-caption-16">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/20_fi_customer_balance.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Customer Balance — FD10N"><img class="capture-image" src="assets/projects/nongshim-e2e/20_fi_customer_balance.jpg" alt="Customer Balance — FD10N" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>20_fi_customer_balance.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 01 / 03 · FI</span><h4 id="ns-caption-16">Customer Balance — FD10N</h4>
-<p>I reviewed customer receivables and changes by period, tracing the balances to the customer’s reconciliation account settings.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/20_fi_customer_balance.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Customer Balance — FD10N"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/20_fi_customer_balance.jpg" alt="Customer Balance — FD10N" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>20_fi_customer_balance.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">FI</span><h4 id="ns-caption-16">Customer Balance — FD10N</h4>
+<p>I reviewed customer receivables and changes by period, tracing the balances to the customer’s reconciliation account settings.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-17">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/21_fi_vendor_clearing.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Vendor Clearing — F-44"><img class="capture-image" src="assets/projects/nongshim-e2e/21_fi_vendor_clearing.jpg" alt="Vendor Clearing — F-44" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>21_fi_vendor_clearing.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 02 / 03 · FI</span><h4 id="ns-caption-17">Vendor Clearing — F-44</h4>
-<p>I checked vendor open item clearing and the accounting steps that follow procurement.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/21_fi_vendor_clearing.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Vendor Clearing — F-44"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/21_fi_vendor_clearing.jpg" alt="Vendor Clearing — F-44" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>21_fi_vendor_clearing.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">FI</span><h4 id="ns-caption-17">Vendor Clearing — F-44</h4>
+<p>I checked vendor open item clearing and the accounting steps that follow procurement.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-18">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/22_fi_profit_center.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Profit center amounts — KE5T"><img class="capture-image" src="assets/projects/nongshim-e2e/22_fi_profit_center.jpg" alt="Profit center amounts — KE5T" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>22_fi_profit_center.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 03 / 03 · FI</span><h4 id="ns-caption-18">Profit center amounts — KE5T</h4>
-<p>I reviewed balances by profit center and checked them against FI figures. The example follows the EC-PCA explanation in our slides.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/22_fi_profit_center.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Profit center amounts — KE5T"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/22_fi_profit_center.jpg" alt="Profit center amounts — KE5T" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>22_fi_profit_center.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">FI</span><h4 id="ns-caption-18">Profit center amounts — KE5T</h4>
+<p>I reviewed balances by profit center and checked them against FI figures. The example follows the EC-PCA explanation in our slides.</p></div>
  </article>
 </div></section>
-<section class="e2e-chapter" id="nongshim-co" aria-labelledby="nongshim-title-6"><p class="eyebrow">CHAPTER 06</p>
-<h2 class="chapter-title" id="nongshim-title-6">06. CO — Controlling</h2>
+<section class="e2e-chapter" id="nongshim-co" aria-labelledby="nongshim-title-6">
+<h2 class="chapter-title" id="nongshim-title-6">CO — Controlling</h2>
 <p class="chapter-intro">I reviewed the organizational structure for controlling and the actual costs. This section separates CO analysis from FI reporting.</p>
 <div class="capture-list"><article class="capture-step" aria-labelledby="ns-caption-19">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/23_co_cost_center.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Cost Center Actual Cost — KSB1"><img class="capture-image" src="assets/projects/nongshim-e2e/23_co_cost_center.jpg" alt="Cost Center Actual Cost — KSB1" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>23_co_cost_center.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 01 / 01 · CO</span><h4 id="ns-caption-19">Cost Center Actual Cost — KSB1</h4>
-<p>The report shows actual cost line items by cost center and how they relate to FI documents and manufacturing costs.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/23_co_cost_center.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Cost Center Actual Cost — KSB1"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/23_co_cost_center.jpg" alt="Cost Center Actual Cost — KSB1" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>23_co_cost_center.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">CO</span><h4 id="ns-caption-19">Cost Center Actual Cost — KSB1</h4>
+<p>The report shows actual cost line items by cost center and how they relate to FI documents and manufacturing costs.</p></div>
  </article>
 </div></section>
-<section class="e2e-chapter" id="nongshim-delivery" aria-labelledby="nongshim-title-7"><p class="eyebrow">CHAPTER 07</p>
-<h2 class="chapter-title" id="nongshim-title-7">07. Custom delivery management program</h2>
+<section class="e2e-chapter" id="nongshim-delivery" aria-labelledby="nongshim-title-7">
+<h2 class="chapter-title" id="nongshim-title-7">Custom delivery management program</h2>
 <p class="chapter-intro">I developed the delivery tracking program <strong>ZNS_SD_DMGMT</strong>. It reads plant and ship-to addresses, calls translation, geocoding and routing APIs, and displays a map in the SAP GUI HTML Viewer.</p>
 <div class="capture-list"><article class="capture-step" aria-labelledby="ns-caption-20">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/04_delivery_management.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Delivery tracking selection screen"><img class="capture-image" src="assets/projects/nongshim-e2e/04_delivery_management.jpg" alt="Delivery tracking selection screen" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>04_delivery_management.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 01 / 02 · SD / Custom ABAP</span><h4 id="ns-caption-20">Delivery tracking selection screen</h4>
-<p>The user enters a sales organization to retrieve delivery documents and their status.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/04_delivery_management.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Delivery tracking selection screen"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/04_delivery_management.jpg" alt="Delivery tracking selection screen" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>04_delivery_management.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">SD / Custom ABAP</span><h4 id="ns-caption-20">Delivery tracking selection screen</h4>
+<p>The user enters a sales organization to retrieve delivery documents and their status.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-21">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/05_delivery_map.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Delivery routes in ALV and HTML Viewer"><img class="capture-image" src="assets/projects/nongshim-e2e/05_delivery_map.jpg" alt="Delivery routes in ALV and HTML Viewer" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>05_delivery_map.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 02 / 02 · SD / Custom ABAP</span><h4 id="ns-caption-21">Delivery routes in ALV and HTML Viewer</h4>
-<p>Selecting a document and item in ALV retrieves the delivery address data and displays the route in HTML Viewer.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/05_delivery_map.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Delivery routes in ALV and HTML Viewer"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/05_delivery_map.jpg" alt="Delivery routes in ALV and HTML Viewer" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>05_delivery_map.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">SD / Custom ABAP</span><h4 id="ns-caption-21">Delivery routes in ALV and HTML Viewer</h4>
+<p>Selecting a document and item in ALV retrieves the delivery address data and displays the route in HTML Viewer.</p></div>
  </article>
 </div></section>
-<section class="e2e-chapter" id="nongshim-technical" aria-labelledby="nongshim-title-8"><p class="eyebrow">CHAPTER 08</p>
-<h2 class="chapter-title" id="nongshim-title-8">08. Technical note — API integration</h2>
+<section class="e2e-chapter" id="nongshim-technical" aria-labelledby="nongshim-title-8">
+<h2 class="chapter-title" id="nongshim-title-8">Technical note — API integration</h2>
 <p class="chapter-intro">These slides trace the implementation from the ABAP event handler through the external APIs and web proxy.</p>
 <div class="capture-list"><article class="capture-step" aria-labelledby="ns-caption-22">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/24_technical_architecture.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: HTML Viewer and API calls"><img class="capture-image" src="assets/projects/nongshim-e2e/24_technical_architecture.jpg" alt="HTML Viewer and API calls" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>24_technical_architecture.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 01 / 05 · Technical Note</span><h4 id="ns-caption-22">HTML Viewer and API calls</h4>
-<p>The program reads delivery addresses and calls the translation, geocoding and directions APIs in sequence.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/24_technical_architecture.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: HTML Viewer and API calls"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/24_technical_architecture.jpg" alt="HTML Viewer and API calls" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>24_technical_architecture.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">Technical Note</span><h4 id="ns-caption-22">HTML Viewer and API calls</h4>
+<p>The program reads delivery addresses and calls the translation, geocoding and directions APIs in sequence.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-23">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/25_technical_item_event.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Double-clicking a delivery item"><img class="capture-image" src="assets/projects/nongshim-e2e/25_technical_item_event.jpg" alt="Double-clicking a delivery item" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>25_technical_item_event.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 02 / 05 · Technical Note</span><h4 id="ns-caption-23">Double-clicking a delivery item</h4>
-<p>The event handler reads plant and customer addresses from an ABAP internal table and prepares the API request data.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/25_technical_item_event.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Double-clicking a delivery item"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/25_technical_item_event.jpg" alt="Double-clicking a delivery item" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>25_technical_item_event.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">Technical Note</span><h4 id="ns-caption-23">Double-clicking a delivery item</h4>
+<p>The event handler reads plant and customer addresses from an ABAP internal table and prepares the API request data.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-24">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/07_naver_api_technical_note.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Calling the Papago API — CL_HTTP_CLIENT"><img class="capture-image" src="assets/projects/nongshim-e2e/07_naver_api_technical_note.jpg" alt="Calling the Papago API — CL_HTTP_CLIENT" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>07_naver_api_technical_note.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 03 / 05 · Technical Note</span><h4 id="ns-caption-24">Calling the Papago API — CL_HTTP_CLIENT</h4>
-<p>I built the HTTP headers and request body and mapped the JSON response to an ABAP structure. The original slide masks the API credentials.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/07_naver_api_technical_note.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Calling the Papago API — CL_HTTP_CLIENT"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/07_naver_api_technical_note.jpg" alt="Calling the Papago API — CL_HTTP_CLIENT" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>07_naver_api_technical_note.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">Technical Note</span><h4 id="ns-caption-24">Calling the Papago API — CL_HTTP_CLIENT</h4>
+<p>I built the HTTP headers and request body and mapped the JSON response to an ABAP structure. The original slide masks the API credentials.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-25">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/26_technical_geocoding.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Converting addresses to coordinates"><img class="capture-image" src="assets/projects/nongshim-e2e/26_technical_geocoding.jpg" alt="Converting addresses to coordinates" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>26_technical_geocoding.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 04 / 05 · Technical Note</span><h4 id="ns-caption-25">Converting addresses to coordinates</h4>
-<p>The program URL-encodes the translated addresses, calls the geocoding API, checks the response status and extracts latitude and longitude.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/26_technical_geocoding.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Converting addresses to coordinates"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/26_technical_geocoding.jpg" alt="Converting addresses to coordinates" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>26_technical_geocoding.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">Technical Note</span><h4 id="ns-caption-25">Converting addresses to coordinates</h4>
+<p>The program URL-encodes the translated addresses, calls the geocoding API, checks the response status and extracts latitude and longitude.</p></div>
  </article>
 <article class="capture-step" aria-labelledby="ns-caption-26">
-  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/27_technical_proxy.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: JavaScript proxy and route lookup"><img class="capture-image" src="assets/projects/nongshim-e2e/27_technical_proxy.jpg" alt="JavaScript proxy and route lookup" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>27_technical_proxy.jpg</small></span></a></div>
-  <div class="capture-copy"><span class="capture-step-label">FIGURE 05 / 05 · Technical Note</span><h4 id="ns-caption-26">JavaScript proxy and route lookup</h4>
-<p>The web view and proxy receive coordinates from ABAP and use them to request a route from the Naver Directions API.</p>
-<span class="capture-zoom-hint">Open full-size image</span></div>
+  <div class="capture-visual"><a class="capture-image-link" href="assets/projects/nongshim-e2e/27_technical_proxy.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: JavaScript proxy and route lookup"><img class="capture-image" width="2112" height="1188" src="assets/projects/nongshim-e2e/27_technical_proxy.jpg" alt="JavaScript proxy and route lookup" loading="lazy" decoding="async" /><span class="capture-fallback" hidden>Image unavailable.<br><small>27_technical_proxy.jpg</small></span></a></div>
+  <div class="capture-copy"><span class="capture-step-label">Technical Note</span><h4 id="ns-caption-26">JavaScript proxy and route lookup</h4>
+<p>The web view and proxy receive coordinates from ABAP and use them to request a route from the Naver Directions API.</p></div>
  </article>
 </div></section>
-<section class="e2e-chapter" id="nongshim-troubleshooting" aria-labelledby="nongshim-title-9"><p class="eyebrow">CHAPTER 09</p>
-<h2 class="chapter-title" id="nongshim-title-9">09. Resolving a schedule delay</h2>
+<section class="e2e-chapter" id="nongshim-troubleshooting" aria-labelledby="nongshim-title-9">
+<h2 class="chapter-title" id="nongshim-title-9">Resolving a schedule delay</h2>
 <p class="chapter-intro">When work fell behind, I investigated the cause before cutting scope. The original slides have no screenshots of the error, so this section describes my experience directly.</p>
 <div class="detail-grid e2e-issues">
  <article class="detail-panel surface"><h3>Material Ledger blocked the initial goods receipt</h3>
@@ -227,5 +201,5 @@
 </article>
  </div><p class="e2e-note">This was a university project, not a production incident. The presentation does not include error screenshots or a history of schedule changes.</p>
 </section>
-<a class="action-link" href="#/projects">← All Projects</a>
+<a class="action-link" href="#/projects">All projects</a>
 </section>
