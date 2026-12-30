@@ -14,6 +14,7 @@ const menu=document.getElementById("navigator");
 const toggle=document.getElementById("menu-toggle");
 const backdrop=document.getElementById("nav-backdrop");
 let requestSerial=0;
+let jumpTarget=null, chapterFrame=0;
 const languageKey="portfolio-language";
 const languageSwitch=document.querySelector(".language-switch");
 let language=/^ko(-|$)/i.test(navigator.language) ? "ko" : "en";
@@ -90,6 +91,7 @@ async function render(){
   );
  }
  closeMenu();window.scrollTo({top:0,behavior:"instant"});
+ jumpTarget=null;updateChapter();
 }
 document.querySelector(".skip-link").addEventListener("click",event=>{event.preventDefault();content.focus();});
 toggle.addEventListener("click",()=>setMenu(!menu.classList.contains("is-open")));
@@ -104,9 +106,48 @@ content.addEventListener("click",event=>{
  const section=document.getElementById(id);
  if(!section)return;
  event.preventDefault();
- section.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
- content.querySelectorAll(".chapter-link").forEach(button=>button.classList.toggle("is-current",button.dataset.scrollTo===id));
+ jumpTarget=section;
+ setChapter(id);
+ section.scrollIntoView({behavior:scrollBehavior(),block:"start"});
+ queueChapter();
 });
+
+/* Keep the section tabs in step with the scroll position. */
+function scrollBehavior(){return matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth";}
+function setChapter(id){
+ const current=content.querySelector(`.chapter-link[data-scroll-to="${id}"]`);
+ if(!current||current.getAttribute("aria-current"))return;
+ content.querySelectorAll(".chapter-link").forEach(button=>{
+  button.classList.toggle("is-current",button===current);
+  if(button===current)button.setAttribute("aria-current","true");else button.removeAttribute("aria-current");
+ });
+ /* Long tab bars scroll sideways on phones: bring the current tab to the middle. */
+ const bar=current.parentElement, barBox=bar.getBoundingClientRect(), box=current.getBoundingClientRect();
+ bar.scrollTo({left:bar.scrollLeft+box.left-barBox.left-(barBox.width-box.width)/2,behavior:scrollBehavior()});
+}
+function updateChapter(){
+ chapterFrame=0;
+ const atEnd=scrollY>0&&innerHeight+scrollY>=document.documentElement.scrollHeight-2;
+ if(jumpTarget){
+  /* While a pressed tab is still scrolling into place, leave it selected. */
+  const gap=jumpTarget.getBoundingClientRect().top-parseFloat(getComputedStyle(jumpTarget).scrollMarginTop);
+  if(Math.abs(gap)<=2||(atEnd&&gap>0))jumpTarget=null;
+  return;
+ }
+ const sections=[...content.querySelectorAll(".chapter-link")].map(button=>document.getElementById(button.dataset.scrollTo)).filter(Boolean);
+ if(!sections.length)return;
+ /* A section becomes current once its top passes the upper third of the screen. */
+ const line=innerHeight*.3;
+ let current=sections[0];
+ for(const section of sections)if(section.getBoundingClientRect().top<=line)current=section;
+ if(atEnd)current=sections[sections.length-1];
+ setChapter(current.id);
+}
+function queueChapter(){if(!chapterFrame)chapterFrame=requestAnimationFrame(updateChapter);}
+window.addEventListener("scroll",queueChapter,{passive:true});
+window.addEventListener("resize",queueChapter);
+/* The reader can take over at any time during a jump. */
+["wheel","touchmove","keydown"].forEach(type=>document.addEventListener(type,()=>{jumpTarget=null;},{passive:true}));
 
 /* Copy Toss MiniApp link directly from the KT project detail page. */
 content.addEventListener("click", async event=>{
